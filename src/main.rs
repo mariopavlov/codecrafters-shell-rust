@@ -9,4 +9,15 @@ fn main() {
     // Wait for user input
     let mut input = String::new();
     io::stdin().read_line(&mut input).unwrap();
+
+    let command = input.trim().to_string();
+    if !is_valid(&command) {
+        println!("{}: command not found", command);
+    }
+}
+
+fn is_valid(command: &str) -> bool {
+    // println!("[DEBUG] Checking Command: {}", command);
+
+    return false;
 }
